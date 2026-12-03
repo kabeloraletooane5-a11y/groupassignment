@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse - Streamora</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+    <body>
+    <header class="my-header">
+          <h1>Streamora</h1>
+          <a href="index.html">Home</a>
+          <a href="browse.html">Browse</a>
+          <a href="my-list.html">My List</a>
+          <a href="about.html">About</a>
+      </header>
+      <div class="container">
+        <div class="page">
+          <h2>Browse movies</h2>
+          <label>Search: </label>
+          <input type="text" id="search" placeholder="type a title..." oninput="filterMovies()">
+          <label>Genre: </label>
+          <select id="genre" onchange="filterMovies()">
+            <option>All</option>
+            <option>Action</option>
+            <option>Adventure</option>
+            <option>Animation</option>
+            <option>Biography</option>
+            <option>Horror</option>
+            <option>Musical</option>
+            <option>Romance</option>
+            <option>Science Fiction</option>
+          </select>
+
+          <p id="count"></p>
+          <div id="allMovies"></div>
+        </div>
+
+        <footer>Streamora - web group project 2026</footer>
+        <script src="script.js"></script>
+        <script>filterMovies();</script>
+      </div>
+    </body>
+</html>
